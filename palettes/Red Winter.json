@@ -1,0 +1,29 @@
+{
+  "primary": "#ce0000",
+  "on_primary": "#11111b",
+
+  "secondary": "#ae0000",
+  "on_secondary": "#11111b",
+
+  "tertiary": "#ff0000",
+  "on_tertiary": "#11111b",
+
+  "danger": "#f38ba8",
+  "on_danger": "#11111b",
+
+  "background": "#7e0000",
+  "on_background": "#cdd6f4",
+
+  "background_variant": "#313244",
+  "on_background_variant": "#a3b4eb",
+
+  "background_contrast": "#181825",
+  "on_background_contrast": "#cdd6f4",
+
+    "success": "#00d443",
+    "on_success": "#ffffff",
+
+  "outline": "#9e0000",
+  "shadow": "#11111b",
+  "highlight": "#45475a"
+}
